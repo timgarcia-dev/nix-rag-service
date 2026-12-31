@@ -1,5 +1,7 @@
 # nix-rag-service
 
+[![CI](https://github.com/timgarcia-dev/nix-rag-service/actions/workflows/ci.yml/badge.svg)](https://github.com/timgarcia-dev/nix-rag-service/actions/workflows/ci.yml)
+
 A tested, containerized **FastAPI** local RAG service built inside a reproducible **Nix Flake** sandbox on **NixOS (`aarch64`)**, backed by **ChromaDB** and **Ollama** (with macOS Metal GPU bridge support).
 
 ## Features
