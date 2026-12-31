@@ -1,0 +1,9 @@
+.direnv/
+.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+chroma_db/
+*.sqlite3
+.DS_Store

@@ -1,0 +1,25 @@
+[project]
+name = "rag-service"
+version = "0.1.0"
+description = "Reproducible FastAPI local RAG service on NixOS"
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb",
+    "fastapi",
+    "ollama",
+    "pydantic",
+    "uvicorn",
+]
+
+[dependency-groups]
+dev = [
+    "httpx",
+    "pytest",
+    "ruff",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
